@@ -5940,6 +5940,8 @@ ilfoglio.it##+js(ra, class, div.paywall-wrapper__story-content, stay)
 ilfoglio.it##div.paywall
 ilsole24ore.com##+js(ra, style, body[style], stay)
 ilsole24ore.com##div.s24_adb
+inc.com##+js(ra, class, div.paywall, stay)
+inc.com##+js(rc, h-[600px], div.article-container--locked, stay)
 ||inc42.com/wp-admin/admin-ajax.php|$xmlhttprequest,~third-party
 /\.independent\.co\.uk\/.+\.html\?rel=plus/$inline-script,domain=independent.co.uk
 /\.the-independent\.com\/.+\.html\?rel=plus/$inline-script,domain=the-independent.com
@@ -17992,6 +17994,7 @@ www.youtube.com##ytd-talk-to-recs-flow-renderer
 ||widget.kapa.ai^$third-party
 ||widget.prod.equally.ai^$third-party
 ||widget.sitegpt.ai^$subdocument,third-party
+||wnstn.ai^$third-party
 
 ! ----- https://raw.githubusercontent.com/easylist/ruadlist/master/js-fixes-experimental.txt -----
 growhow.in.ua###custom-background-css:remove()
@@ -18374,6 +18377,7 @@ rbc.ru##+js(set-attr, .content-custom [href*="?from="]:not([href*="utm"]), targe
 fishki.net##+js(set-attr, .cycle-carousel-wrap > a.bottom_slide__item > img, src, [data-src])
 fishki.net##+js(set-attr, .drag_element a[href*=".html"], target, true)
 eneyida.tv##+js(set-attr, .owl-item > a > img, src, [data-src])
+rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 rbc.ru##+js(set-attr, a[href*="?from=newsfeed"][data-role="title-link"], target, true)
 overclockers.ru##+js(set-attr, img[src="https://overclockers.ru/assets/logo_gray_stub.gif"], src, [data-src])
 joyreactor.cc,reactor.cc##+js(set-attr, video, controls, true)
@@ -18661,7 +18665,7 @@ smaxim.*##+js(set-constant, flashvars.protect_block, '')
 studizba.com,surl.*##+js(nano-setInterval-booster, #timer)
 ixbt.pro##style[id^="branding-"]:remove()
 translate.yandex.ru,translate.yandex.*##+js(set-constant, Object.prototype.dispatchSignalCallbacks, undefined)
-embed.smotrim.ru,gofrag.ru,radiosputnik.ru,videobel.by##video:remove-attr(autoplay)
+embed.smotrim.ru,gofrag.ru,radiosputnik.ru,rbc.ru,videobel.by##video:remove-attr(autoplay)
 3dnews.ru##video[autoplay="autoplay"]:remove-attr(autoplay)
 kino-teatr.ru,kinoafisha.info,kinonews.ru##videotronic-player:remove-attr(data-video-autoplay)
 ya.ru,yandex.*##+js(remove-node-text, script, /DistributionLinkBro|-masonry-feed-/)
@@ -20400,6 +20404,7 @@ porofessor.gg##+js(rmnt, script, poroAdblockWall)
 express.co.uk##div[style^="bottom: 0px; left: 0px; position: fixed; width:"][style*="z-index: "]
 ||tranimaci.com/api/ads?$xhr,1p
 tranimaci.com##+js(trusted-replace-argument, JSON.parse, 0, repl:/"preRollAds":/"noPreRollAds":/, condition, preRollAds)
+@@||lequipe.fr^$ghide
 
 ! ----- https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt -----
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
