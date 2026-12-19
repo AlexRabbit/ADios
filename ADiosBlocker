@@ -160,6 +160,7 @@
 ||xad.dnoticias.pt^
 ||adclient-uol.lp.uol.com.br^
 ||adv.r7.com^
+formadeganhardinheiro.net,baixafilmestorrent10.com##+js(prevent-fetch, mode:no-cors)
 pornosubtitula2.com##+js(abort-on-stack-trace, document.createElement, checkAdBlocker)
 pornosubtitula2.com##+js(addEventListener-defuser, /detect/, )
 pornosubtitula2.com##+js(set-constant, __sub2HandleAabcDetection, undefined)
@@ -1362,6 +1363,9 @@ abola.pt,linkliberado.xyz,guardianocturna.mx,3djuegos.com.mx,cine.com,3djuegospc
 rapirecetas.com,tiohentai.com,maistocadas.mus.br,serviporno.com,solvetic.com,gamesfull.app,agazeta.com.br,lasexta.com,extra.ec,globo.com,amomeupet.org,cifras.com.br,gaz.com.br,placar.com.br,futebolinterior.com.br,tvhistoria.com.br,tribunapr.uol.com.br,diariodonordeste.verdesmares.com.br,sbt.com.br,atomixhq.*,jc.ne10.uol.com.br,internetpasoapaso.com,acidadeon.com,leouve.com.br,larazon.es,infoescola.com,cbn.globoradio.globo.com,abril.com.br,odia.ig.com.br,especiais.g1.globo.com,tribunapr.com.br,anime-tube.tv##.ads
 latinomegahd.net,muyinteresante.okdiario.com,subrayado.com.uy,cl1ca.com,periodicocorreo.com.mx,guiavidaesaude.com,muyinteresante.com,reporteindigo.com,omelete.com.mx,c5n.com,t13.cl,solowrestling.mundodeportivo.com,todojujuy.com,mendozapost.com,meiobit.com,brasilparalelo.com.br,tvonline.fan,laprensagrafica.com,ahoragranada.com,correio24horas.com.br,cnnespanol.cnn.com,motociclismo.es,sub100.com.br,theenemy.com.br,manhwas.net,rpp.pe,ambito.com,economipedia.com,informador.mx,elinformador.com.co,cronista.com,rionegro.com.ar,diariodecuyo.com.ar,voydeviaje.com.ar,guarda14.com,viapais.com.ar,agazeta.com.br,eleconomista.com.mx,metropolitanafm.com.br,tycsports.com,elespectador.com,bnews.com.br,migalhas.com.br,losandes.com.ar,lavoz.com.ar,mundo.sputniknews.com,omelete.com.br,lapoliticaonline.*,valenciaplaza.com,dalealbo.cl,globo.com,defesanet.com.br,mibrujula.com,lyon.kim,26noticias.com.ar,auniao.com,clickpb.com.br,emagister.com,lanacion.com.ar,parana-online.com.br,r7.com,toxico-pc.com,uol.com.br##body .banner
 mmorpgbr.com.br,mundoisosgratis.com,actualidadiphone.com,lucrandoideias.com,proandroid.com,lusometeo.com,kltutors.com,eloutput.com,mundobytes.com,techondicas.com,jornalrepercussao.com.br,zonaaps.com,gamevicio.com,blog.desdelinux.net,megacanais.com,terrabrasilnoticias.com,psxbrasil.com.br,elrincondecabra.com,atelevisao.com,ahnegao.com.br,anmosugoi.com,linuxadictos.com,juegosdepcfull.com,pizzafria.ig.com.br,paraveronline.org,sayrodigital.net,cineplus123.org,cinemitas.org,androidayuda.com,sport.es,comandoplay.com,comandotorrents.to,adrenaline.com.br,ncultura.pt,animesdigital.org,wwwhatsnew.com,descargaseriestv.com,lifeder.com,elrellano.com,elintransigente.com,comando.la,remender.pe,noticiasautomotivas.com.br,idinheiro.com.br,diariodocomercio.com.br##body .code-block:not(#style_important)
+vip.pt###vip_hp_mrecs
+vip.pt##div[style^="min-height:"]:has(> div[data-pub])
+fapfapgames.com##.rodape-flutuante-adulto
 cuevanas3.pro##section#publishers
 ||dai.grupogodo.com/md/adloader.js
 mundodeportivo.com##.irr-container
@@ -17760,10 +17764,13 @@ bonappetit.com##.AIChatBotTickerWrapper-kWIqhl
 ndtv.com,ndtv.in##.ASum_wr
 search.yahoo.co.jp##.AiAssistant
 search.yahoo.co.jp##.AnswerAiNavigation
+finance.biggo.com##.AskAIButton_wrapper__IzpbH
 github.blog##.Button[href^="https://github.com/features/copilot"]
 lowes.com##.ChatInviteButton
 coinmarketcap.com##.ChatItemWithChevronRight_chatItemWithChevronRight__5fxY_
 coinmarketcap.com##.FloatingAiChat_floatingAiChatContainer__YJK16
+finance.biggo.com##.Navbar_askAiButton__4JqsB
+finance.biggo.com##.SuggestedQuestions_list__iwTw9
 search.yahoo.co.jp##.Unit__naturalText
 sciencedirect.com##._pendo-guide-walkthrough_
 mail.yahoo.com##.ab_CI.en_0.eo_x.D_F:has([aria-label="Summarize with Yahoo Scout"])
@@ -18734,6 +18741,10 @@ fastpic.org,~new.fastpic.org##a[href*="/big/"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##a[href*="/fullview/"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##a[href="https://static.fastpic.ru/FastPicUploader.apk"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##body > template:remove()
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##+js(set, Object.prototype.autoplay, undefined)
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.horizontal-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vertical-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vjs-loading-spinner
 mail.ru###grid div[class^="feed__"]:remove()
 cloud.mail.ru###react-modals:has(a[href^="https://vk.cc/"])
 account.mail.ru,o2.mail.ru#@#+js()
@@ -20405,6 +20416,22 @@ express.co.uk##div[style^="bottom: 0px; left: 0px; position: fixed; width:"][sty
 ||tranimaci.com/api/ads?$xhr,1p
 tranimaci.com##+js(trusted-replace-argument, JSON.parse, 0, repl:/"preRollAds":/"noPreRollAds":/, condition, preRollAds)
 @@||lequipe.fr^$ghide
+||tools.realgm.com/catch_rp.js
+realgm.com##.container.clearfix.wrapper.main > div:first-child:has(sellwild-ad)
+realgm.com##.small-column-right > div:has(sellwild-ad)
+realgm.com##.interior-column-left > div:has(sellwild-ad)
+basketball.realgm.com##div.realgm-recirc:nth-of-type(7)
+||html-load.com^$script,xhr,domain=procyclingstats.com
+||vividcoast.me^$3p,script,redirect=noop.js
+procyclingstats.com##.desktop-ad
+lewdsteam.com##+js(rmnt, script, /visibility === 'hidden'|adConfig/)
+lewdsteam.com##.xpop
+lewdsteam.com###vs-floating-ad, .is-ad-loading
+lewdsteam.com##[href^="https://join.hentaisex3d.com"]
+||spicybox-generations.b-cdn.net^
+aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
+aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
+fareeqx.com##+js(nostif, jso$)
 
 ! ----- https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt -----
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
