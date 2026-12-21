@@ -418,7 +418,6 @@ cursomecanet.com#@#.ads-div
 cursomecanet.com##+js(remove-node-text, script, modifiedParagraphs.add)
 cursomecanet.com##+js(no-setTimeout-if, Por favor)
 cursomecanet.com##center > a[href$=".exe"]:style(display: block !important;)
-enlacito.com##+js(prevent-fetch, method:HEAD)
 kumanga.com##+js(no-setInterval-if, console[_0x)
 informetecnologico.com,firesload.com,gourlcero.com,gourlpaste.com,softwarepc.es,gourlpro.com,casperhd.com,short.7hd.club##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=youtube-player.sbtlab.io
@@ -521,8 +520,8 @@ southparkstudios.com.br,southpark.lat##+js(google-ima)
 ||imasdk.googleapis.com/pal/sdkloader/pal.js$script,redirect=noop.js,domain=southparkstudios.com.br|southpark.lat
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=southparkstudios.com.br|southpark.lat
 @@||mssl.fwmrm.net/libs/adm/*/AdManager.js$domain=southparkstudios.com.br|southpark.lat
-fotise.com,qwanturankpro.net,neworldtravel.com,financialtrust.info,tulink.org,acortados.com,notipostingt.com##+js(set-constant, AdBlockDetector.prototype.test, falseFunc)
-neworldtravel.com,financialtrust.info,tulink.org,acortados.com,todoandroid.live,gadgetzona.net,qwanturankpro.com##+js(prevent-fetch, method:HEAD)
+fotise.com,qwanturankpro.net,neworldtravel.com,financialtrust.info,acortados.com,notipostingt.com##+js(set-constant, AdBlockDetector.prototype.test, falseFunc)
+neworldtravel.com,financialtrust.info,acortados.com,todoandroid.live,gadgetzona.net,qwanturankpro.com##+js(prevent-fetch, method:HEAD)
 softwareany.net##+js(addEventListener-defuser, load, detect-modal)
 softwareany.net#@#ins.adsbygoogle[data-ad-client]
 softwareany.net#@#ins.adsbygoogle[data-ad-slot]
@@ -19808,6 +19807,7 @@ ilforumdeibrutti.is##+js(rmnt, script, /adblock|simgad|publishertag|ad-banner|ge
 ||ilforumdeibrutti.is/js/site-core.js
 ilforumdeibrutti.is##style:has-text(html.sc-ok):remove()
 ilforumdeibrutti.is###sc-loading
+||ilforumdeibrutti.is/js/fdb-ui.js
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=i24news.tv
 @@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$script,domain=i24news.tv
 aninami.site##+js(trusted-set-local-storage-item, aninami-smartlink-last, $now$)
@@ -20398,7 +20398,7 @@ hesgoal.ltd,hesgoal.wiki##+js(rmnt, script, .offsetHeight)
 ||qzzfaxvnzi.com^
 ||vjopuvukfukqub.com^
 comix.li,comix.ws,comix.st##.home-banner
-comix.li,comix.ws,comix.st##+js(nowoif)
+comix.li,comix.ws,comix.st##+js(nowoif, !comix.)
 voembed.net##+js(rmnt, script, .visibility = 'hidden')
 voembed.net###uix_99_1
 portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
@@ -20432,6 +20432,10 @@ lewdsteam.com##[href^="https://join.hentaisex3d.com"]
 aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
 aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
 fareeqx.com##+js(nostif, jso$)
+freecode.sh##+js(no-fetch-if, method:HEAD)
+freecode.sh##.placement-card
+||rizlcumc.de^
+||myandroid.org/newjs/afi.js
 
 ! ----- https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt -----
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
